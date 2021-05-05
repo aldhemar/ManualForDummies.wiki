@@ -1,0 +1,4 @@
+- sh ip int br (lista las interfaces)
+- erase start (borra toda la configuracion del router)
+- copy run start (grabar configuracion router)
+- sh ip rou (mostrar los enturamientos del route)
