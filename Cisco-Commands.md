@@ -2,3 +2,4 @@
 - erase start (borra toda la configuracion del router)
 - copy run start (grabar configuracion router)
 - sh ip rou (mostrar los enturamientos del route)
+- sh running-config (mostrar la configuracion realizada)
