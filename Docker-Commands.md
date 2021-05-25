@@ -8,3 +8,8 @@ docker cp  C:/Developer/Ceibos.bak  fernandez:/var/opt/mssql/bk/Ceibos.bak
 
 
 docker run --name jeruth -e 'ACCEPT_EULA=YES' -e 'SA_PASSWORD=Retailcs50*' -e 'tz=Lima/America' -p 2501:1433 -d aldhemar/retailcustomsolution:jeruth
+
+
+---------
+ net stop winnat
+ net start winnat
