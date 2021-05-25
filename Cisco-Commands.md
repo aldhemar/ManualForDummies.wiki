@@ -4,3 +4,5 @@
 - sh ip rou (mostrar los enturamientos del route)
 - sh running-config (mostrar la configuracion realizada)
 - cancelar translating : SHIFT + CTRL + 6
+-  [calculadora de ips](https://www.calculadora-redes.com/)
+- [Tabla de Ips y hosts](https://yolosolucionoasi.blogspot.com/2011/11/resuelto-como-saber-cuantos-hosts-hay.html) 
