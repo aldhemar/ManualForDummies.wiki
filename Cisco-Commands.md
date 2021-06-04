@@ -7,3 +7,5 @@
 -  [calculadora de ips](https://www.calculadora-redes.com/)
 - [Tabla de Ips y hosts](https://yolosolucionoasi.blogspot.com/2011/11/resuelto-como-saber-cuantos-hosts-hay.html) 
 - sh ip eigrp neighbors (mostrar routers vecinos)
+- show interfaces
+- show ip eigrp topology
